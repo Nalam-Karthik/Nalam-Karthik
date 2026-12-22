@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="84" viewBox="0 0 880 84" role="img" aria-label="Shiftless: Zero-downtime Postgres schema changes with Alembic. 0 vs 4,767 failed, 1M rows under 300 req/s."><title>Shiftless: Zero-downtime Postgres schema changes with Alembic. 0 vs 4,767 failed, 1M rows under 300 req/s.</title><style>
+svg{--paper:#0d1013;--paper2:#15191c;--paper3:#06080b;--ink:#eceff2;--ink2:#c3c8cc;--muted:#9da2a8;--rule:#2d3135;--rule2:#484e54;--accent:#f7b83d;--cool:#6ebcfc;--ok:#61cb7c;--oksoft:#162519;--bad:#f66d67;--badsoft:#2f1a18}
+.bg{fill:var(--paper)} .p2{fill:var(--paper2);stroke:var(--rule);stroke-width:1} .p3{fill:var(--paper3)}
+.rule{stroke:var(--rule);stroke-width:1} .spine{stroke:var(--rule2);stroke-width:1}
+.s{font-family:'Host Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif} .m{font-family:'Atkinson Hyperlegible Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-variant-numeric:tabular-nums slashed-zero}
+.ink{fill:var(--ink)} .ink2{fill:var(--ink2)} .mut{fill:var(--muted)}
+.amb{fill:var(--accent)} .cool{fill:var(--cool)} .ok{fill:var(--ok)} .bad{fill:var(--bad)}
+.oks{fill:var(--oksoft)} .bads{fill:var(--badsoft)}
+.w5{font-weight:500} .disp{font-weight:500;letter-spacing:-0.03em}
+</style><rect class="bg" width="880" height="84" rx="10"/><rect class="p2" x="0.5" y="0.5" width="879" height="83" rx="10"/><text x="24" y="36" class="s w5 ink" font-size="18">Shiftless</text><text x="24" y="62" class="s mut" font-size="14">Zero-downtime Postgres schema changes with Alembic.</text><line class="rule" x1="560" y1="0" x2="560" y2="84"/><text x="584" y="38" class="m cool" font-size="15">0 vs 4,767 failed</text><text x="584" y="62" class="s mut" font-size="12">1M rows under 300 req/s</text></svg>
