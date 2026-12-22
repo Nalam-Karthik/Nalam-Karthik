@@ -23,22 +23,22 @@ Systems that have to **stay correct when things go wrong**: workers crash, broke
 
 ### Featured projects
 
-**[ClaimStream](https://github.com/Nalam-Karthik/claimstream)** · Kafka · PostgreSQL · FastAPI · k6
+**[ClaimStream](https://github.com/Nalam-Karthik/claimstream)** · Kafka · PostgreSQL · FastAPI · k6<br>
 Health-insurance claims adjudication on Kafka. Each decision is recorded **exactly once**, even when workers crash mid-batch, brokers die, or a claim arrives three times. Ships with a k6 + xk6-kafka benchmark suite and a broker-kill chaos test.
 
-**[Ledgerly](https://github.com/Nalam-Karthik/ledgerly)** · FastAPI · PostgreSQL · Redis · Kafka
+**[Ledgerly](https://github.com/Nalam-Karthik/ledgerly)** · FastAPI · PostgreSQL · Redis · Kafka<br>
 Double-entry wallet and payments API. 50 concurrent transfers against one balance: **exactly 20 succeed, balance ends at 0**. A 23,872-request load test ends with the ledger still reconciled.
 
-**[Shiftless](https://github.com/Nalam-Karthik/shiftless)** · PostgreSQL · Alembic · k6
+**[Shiftless](https://github.com/Nalam-Karthik/shiftless)** · PostgreSQL · Alembic · k6<br>
 Zero-downtime schema changes on a 1M-row table under 300 req/s: **0 failed requests vs 17.7%** for the naive migration.
 
-**[Stepwise](https://github.com/Nalam-Karthik/stepwise)** · FastAPI · PostgreSQL · Claude
+**[Stepwise](https://github.com/Nalam-Karthik/stepwise)** · FastAPI · PostgreSQL · Claude<br>
 Durable runtime for LLM agents: crash-safe journaled steps, **exactly-once tool calls**, human approval gates, cost budgets.
 
-**[Relay](https://github.com/Nalam-Karthik/relay)** · FastAPI · Redis · OpenAI-compatible API
+**[Relay](https://github.com/Nalam-Karthik/relay)** · FastAPI · Redis · OpenAI-compatible API<br>
 LLM gateway with budgets, rate limits, PII redaction, caching and failover: **1,400 req/s, p99 150 ms** with 15% of upstream calls failing.
 
-**[Multi-Agent GraphRAG](https://github.com/Nalam-Karthik/autonomous-multi-agent-graphrag)** · LangGraph · Neo4j · ChromaDB
+**[Multi-Agent GraphRAG](https://github.com/Nalam-Karthik/autonomous-multi-agent-graphrag)** · LangGraph · Neo4j · ChromaDB<br>
 LangGraph agents that build a live Neo4j knowledge graph from documents and answer questions with hybrid graph + vector retrieval.
 
 ---
