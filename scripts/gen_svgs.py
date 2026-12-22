@@ -79,10 +79,9 @@ def svg(t, w, h, body, title):
 def hero(t):
     b = []
     b.append(txt(40, 60, "Nalam Karthik", "s w5 amb", 16))
-    for i, line in enumerate(["Systems that stay", "correct when", "they fail."]):
-        b.append(txt(40, 150 + i * 48, line, "s disp ink", 42))
-    b.append(txt(40, 318, "Backend and data engineer,", "s ink2", 17))
-    b.append(txt(40, 344, "final-year CSE at VIT Vellore.", "s ink2", 17))
+    for i, line in enumerate(["Backend and", "applied AI engineer."]):
+        b.append(txt(40, 172 + i * 50, line, "s disp ink", 42))
+    b.append(txt(40, 274, "Final-year CS at VIT Vellore.", "s ink2", 17))
     # Signature panel: the ClaimStream broker-kill run, as a trail and a reading.
     px, py, pw, ph = 470, 36, 374, 348
     b.append(f'<rect class="p2" x="{px}" y="{py}" width="{pw}" height="{ph}" rx="10"/>')
@@ -107,7 +106,7 @@ def hero(t):
         b.append(txt(cx + 18, py + 276, val, f"m {cls}", 40 if val == "0" else 24))
     b.append(f'<line class="rule" x1="{px}" y1="{py + 300}" x2="{px + pw}" y2="{py + 300}"/>')
     b.append(txt(px + 20, py + 328, "Every acknowledged claim reached Postgres.", "s mut", 13))
-    return svg(t, 880, 420, "".join(b), "Nalam Karthik. Systems that stay correct when they fail. ClaimStream benchmark: a Kafka broker killed mid-run, 17,953 claims acknowledged, 17,953 adjudicated, 0 lost.")
+    return svg(t, 880, 420, "".join(b), "Nalam Karthik. Backend and applied AI engineer. Final-year CS at VIT Vellore. ClaimStream benchmark: a Kafka broker killed mid-run, 17,953 claims acknowledged, 17,953 adjudicated, 0 lost.")
 
 
 def diff(t):
